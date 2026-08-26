@@ -25,15 +25,17 @@
 *   `service.name` — имя сервиса.
 *   `operation.name` — название операции (например, `POST /api/orders`, `calculate_cost`, `update_order_status`).
 *   `start_time` и `duration`.
-*   Атрибуты (ключ-значение):
-  *   `order_id` — идентификатор заказа.
-  *   `user_id` — если доступен.
-  *   `client_id` — для API-запросов.
-  *   `status` — результат операции (`success`/`failure`).
-  *   `error.message` — если произошла ошибка.
-  *   `messaging.system = rabbitmq` — для сообщений.
-  *   `http.method`, `http.url`, `http.status_code` — для HTTP-запросов.
-  *   `db.statement` — для запросов к БД (можно обобщённо, без sensitive data).
+
+###   Атрибуты (ключ-значение):
+
+*   `order_id` — идентификатор заказа.
+*   `user_id` — если доступен.
+*   `client_id` — для API-запросов.
+*   `status` — результат операции (`success`/`failure`).
+*   `error.message` — если произошла ошибка.
+*   `messaging.system = rabbitmq` — для сообщений.
+*   `http.method`, `http.url`, `http.status_code` — для HTTP-запросов.
+*   `db.statement` — для запросов к БД (можно обобщённо, без sensitive data).
 
 # 2. Мотивация
 
