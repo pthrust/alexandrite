@@ -104,3 +104,8 @@
 *   Добавляем связь от *Prometheus* к *Alertmanager* и *Grafana* (уже настроена в рамках общего мониторинга).
 *   Добавляем правило в *Grafana* для алертинга на основе созданных метрик.
 
+---
+
+# Трейсинг с OpenTelemetry и Jaeger
+
+<img src="/Task3/tracing.png" alt="Tracing log" width="100%"/>
