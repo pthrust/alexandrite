@@ -108,4 +108,8 @@
 
 # Трейсинг с OpenTelemetry и Jaeger
 
+```bash
+sh start.sh
+```
+
 <img src="/Task3/tracing.png" alt="Tracing log" width="100%"/>
